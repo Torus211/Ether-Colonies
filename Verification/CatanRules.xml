@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="27" result="Passed" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.9694074">
+  <test-suite type="TestSuite" id="1000" name="Эфир — Осколки неба" fullname="Эфир — Осколки неба" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.969407" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1033" name="SkyIslands.Tests.dll" fullname="/Users/torus/Documents/ChatGPT/New project/SkyIslands/Library/ScriptAssemblies/SkyIslands.Tests.dll" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.965299" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="67250" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1034" name="SkyIslands" fullname="SkyIslands" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.965024" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1035" name="Tests" fullname="SkyIslands.Tests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.964704" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1002" name="RulesTests" fullname="SkyIslands.Tests.RulesTests" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.964197" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1005" name="BoardAndDeckHaveOfficialInventory" fullname="SkyIslands.Tests.RulesTests.BoardAndDeckHaveOfficialInventory" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.016284" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="BoardAndDeckHaveOfficialInventory(3)" fullname="SkyIslands.Tests.RulesTests.BoardAndDeckHaveOfficialInventory(3)" methodname="BoardAndDeckHaveOfficialInventory" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="450725470" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.012697" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="BoardAndDeckHaveOfficialInventory(4)" fullname="SkyIslands.Tests.RulesTests.BoardAndDeckHaveOfficialInventory(4)" methodname="BoardAndDeckHaveOfficialInventory" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="623293875" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.000784" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1013" name="DicePayEveryPlayerAndCitiesPayTwice" fullname="SkyIslands.Tests.RulesTests.DicePayEveryPlayerAndCitiesPayTwice" methodname="DicePayEveryPlayerAndCitiesPayTwice" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="67110162" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.001018" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="DistanceRuleAppliesToEveryPlayersBuildings" fullname="SkyIslands.Tests.RulesTests.DistanceRuleAppliesToEveryPlayersBuildings" methodname="DistanceRuleAppliesToEveryPlayersBuildings" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="569493450" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.003822" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="DomesticTradeRequiresBothHandsAndNeverAllowsGifts" fullname="SkyIslands.Tests.RulesTests.DomesticTradeRequiresBothHandsAndNeverAllowsGifts" methodname="DomesticTradeRequiresBothHandsAndNeverAllowsGifts" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="770560325" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.001034" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="ForeignBuildingsBlockRoadExtensionForAllOpponents" fullname="SkyIslands.Tests.RulesTests.ForeignBuildingsBlockRoadExtensionForAllOpponents" methodname="ForeignBuildingsBlockRoadExtensionForAllOpponents" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="633028962" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.000768" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1031" name="FullBotGamePreservesSupplyAndEndsWithTenPoints" fullname="SkyIslands.Tests.RulesTests.FullBotGamePreservesSupplyAndEndsWithTenPoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.918075" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="FullBotGamePreservesSupplyAndEndsWithTenPoints(3,11)" fullname="SkyIslands.Tests.RulesTests.FullBotGamePreservesSupplyAndEndsWithTenPoints(3,11)" methodname="FullBotGamePreservesSupplyAndEndsWithTenPoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1795886968" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.225339" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="FullBotGamePreservesSupplyAndEndsWithTenPoints(3,41)" fullname="SkyIslands.Tests.RulesTests.FullBotGamePreservesSupplyAndEndsWithTenPoints(3,41)" methodname="FullBotGamePreservesSupplyAndEndsWithTenPoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2004351643" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:51Z" duration="0.282483" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="FullBotGamePreservesSupplyAndEndsWithTenPoints(4,11)" fullname="SkyIslands.Tests.RulesTests.FullBotGamePreservesSupplyAndEndsWithTenPoints(4,11)" methodname="FullBotGamePreservesSupplyAndEndsWithTenPoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1419602808" result="Passed" start-time="2026-11-29 15:36:51Z" end-time="2026-11-29 15:36:52Z" duration="0.193868" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="FullBotGamePreservesSupplyAndEndsWithTenPoints(4,41)" fullname="SkyIslands.Tests.RulesTests.FullBotGamePreservesSupplyAndEndsWithTenPoints(4,41)" methodname="FullBotGamePreservesSupplyAndEndsWithTenPoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="757940105" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.215420" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1025" name="HiddenVictoryPointsWinImmediatelyButOnlyOnOwnersTurn" fullname="SkyIslands.Tests.RulesTests.HiddenVictoryPointsWinImmediatelyButOnlyOnOwnersTurn" methodname="HiddenVictoryPointsWinImmediatelyButOnlyOnOwnersTurn" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1171430342" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.001205" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="InvalidSaveCannotIntroduceNegativeResources" fullname="SkyIslands.Tests.RulesTests.InvalidSaveCannotIntroduceNegativeResources" methodname="InvalidSaveCannotIntroduceNegativeResources" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="178088495" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.001092" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="InventionAndMonopolyChooseResourcesAndConserveCards" fullname="SkyIslands.Tests.RulesTests.InventionAndMonopolyChooseResourcesAndConserveCards" methodname="InventionAndMonopolyChooseResourcesAndConserveCards" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="430345961" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000488" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="KnightBeforeDiceReturnsToRollAndDoesNotDiscard" fullname="SkyIslands.Tests.RulesTests.KnightBeforeDiceReturnsToRollAndDoesNotDiscard" methodname="KnightBeforeDiceReturnsToRollAndDoesNotDiscard" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="824879088" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000458" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="LargestArmyRetainsOwnerOnTieAndTransfersOnlyWhenExceeded" fullname="SkyIslands.Tests.RulesTests.LargestArmyRetainsOwnerOnTieAndTransfersOnlyWhenExceeded" methodname="LargestArmyRetainsOwnerOnTieAndTransfersOnlyWhenExceeded" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="31481292" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000391" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="LongestRoadCountsLoopsButNotBranchesTwice" fullname="SkyIslands.Tests.RulesTests.LongestRoadCountsLoopsButNotBranchesTwice" methodname="LongestRoadCountsLoopsButNotBranchesTwice" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="938319072" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000578" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="NewDevelopmentCardsWaitAndOnlyOneCanBePlayed" fullname="SkyIslands.Tests.RulesTests.NewDevelopmentCardsWaitAndOnlyOneCanBePlayed" methodname="NewDevelopmentCardsWaitAndOnlyOneCanBePlayed" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1657838380" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000468" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="PortsRequireBuildingsAndChangeOnlyTheirResourceRate" fullname="SkyIslands.Tests.RulesTests.PortsRequireBuildingsAndChangeOnlyTheirResourceRate" methodname="PortsRequireBuildingsAndChangeOnlyTheirResourceRate" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="976884145" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.001879" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="RobberPreventsProduction" fullname="SkyIslands.Tests.RulesTests.RobberPreventsProduction" methodname="RobberPreventsProduction" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2101820640" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000419" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="SameSeedCreatesTheSameMapAndRandomSequence" fullname="SkyIslands.Tests.RulesTests.SameSeedCreatesTheSameMapAndRandomSequence" methodname="SameSeedCreatesTheSameMapAndRandomSequence" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="304704606" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.001367" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="SettlementNeedsAnOwnRoadAndRejectedBuildIsAtomic" fullname="SkyIslands.Tests.RulesTests.SettlementNeedsAnOwnRoadAndRejectedBuildIsAtomic" methodname="SettlementNeedsAnOwnRoadAndRejectedBuildIsAtomic" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1704949385" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000417" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1009" name="SetupIsSnakeOrderAndSecondHomesReceiveResources" fullname="SkyIslands.Tests.RulesTests.SetupIsSnakeOrderAndSecondHomesReceiveResources" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.006852" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1007" name="SetupIsSnakeOrderAndSecondHomesReceiveResources(3)" fullname="SkyIslands.Tests.RulesTests.SetupIsSnakeOrderAndSecondHomesReceiveResources(3)" methodname="SetupIsSnakeOrderAndSecondHomesReceiveResources" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2034655094" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.001898" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="SetupIsSnakeOrderAndSecondHomesReceiveResources(4)" fullname="SkyIslands.Tests.RulesTests.SetupIsSnakeOrderAndSecondHomesReceiveResources(4)" methodname="SetupIsSnakeOrderAndSecondHomesReceiveResources" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1741202238" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.002636" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1016" name="SevenRequiresExactChosenDiscardAndNewRobberTile" fullname="SkyIslands.Tests.RulesTests.SevenRequiresExactChosenDiscardAndNewRobberTile" methodname="SevenRequiresExactChosenDiscardAndNewRobberTile" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1005734425" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000541" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="SupplyShortageAffectsAllRecipientsOrGivesSinglePlayerRemainder" fullname="SkyIslands.Tests.RulesTests.SupplyShortageAffectsAllRecipientsOrGivesSinglePlayerRemainder" methodname="SupplyShortageAffectsAllRecipientsOrGivesSinglePlayerRemainder" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="62383017" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000494" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="TheftOnlyAllowsAdjacentOpponentWithCards" fullname="SkyIslands.Tests.RulesTests.TheftOnlyAllowsAdjacentOpponentWithCards" methodname="TheftOnlyAllowsAdjacentOpponentWithCards" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="42575359" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000511" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="TwoPlayerVariantIsNotAvailable" fullname="SkyIslands.Tests.RulesTests.TwoPlayerVariantIsNotAvailable" methodname="TwoPlayerVariantIsNotAvailable" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2107959261" result="Passed" start-time="2026-11-29 15:36:52Z" end-time="2026-11-29 15:36:52Z" duration="0.000829" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[<b><color=#2EA3FF>MCP-FOR-UNITY</color></b>: [TestRunnerNoThrottle] Restored Interaction Mode after test run.
+Saving results to: /Users/torus/Documents/ChatGPT/New project/SkyIslands/Verification/CatanRules.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

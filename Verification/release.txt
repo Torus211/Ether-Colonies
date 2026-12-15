@@ -1,0 +1,12 @@
+Ether 0.4.0 — verified 2026-11-29
+Unity 6000.6.8f1
+Rules: 27 EditMode tests passed, zero failures.
+Complete bot-game tests: 3 and 4 players, seeds 11 and 41.
+Save: Unity JsonUtility round-trip and RNG-state check passed.
+macOS: ARM64 build succeeded; 480-frame / 40-second four-player recording; no runtime exceptions.
+Windows: x86-64 PE verified; executable ran in Windows 11 24H2 ARM VM under x64 emulation, 480-frame four-player recording, exit code 0. Native x64 hardware not tested.
+Windows VM graphics: VirtIO GPU 3D; Unity reports a virtual swap-chain timestamp fallback.
+Mac signature: ad-hoc codesign verification passed, including nested libraries. No Apple notarization.
+DMG: hdiutil checksum verification passed; mounted app signature verified.
+UI: menu, 3/4-seat setup, tutorial, settlements, roads and dice inspected. Harbor/banner spacing corrected.
+Plugin: MCP for Unity 10.3.0 imported and compiled; local server installed. Persistent Codex-to-editor connection not configured.

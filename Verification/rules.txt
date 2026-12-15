@@ -1,0 +1,3 @@
+4029 assertions passed. 100 generated maps; 30 full AI matches. Longest match: 16 turns.
+Checked connectivity, balanced generation, exact costs, atomic failures, ownership, bridge anchoring, BFS, action budget, JSON persistence, economy and victory.
+Tutorial path and contract checks passed. Total assertions: 4036.

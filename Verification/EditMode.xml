@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="17" result="Passed" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.0460272">
+  <test-suite type="TestSuite" id="1000" name="Эфир — Осколки неба" fullname="Эфир — Осколки неба" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.046027" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="SkyIslands.Tests.dll" fullname="/Users/torus/Documents/ChatGPT/New project/SkyIslands/Library/ScriptAssemblies/SkyIslands.Tests.dll" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.042350" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="30337" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1022" name="SkyIslands" fullname="SkyIslands" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.042156" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="SkyIslands.Tests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.042039" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="RulesTests" fullname="SkyIslands.Tests.RulesTests" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.041694" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="BridgesAnchorBothEndpoints" fullname="SkyIslands.Tests.RulesTests.BridgesAnchorBothEndpoints" methodname="BridgesAnchorBothEndpoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1164189256" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.008086" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="BridgeThenSettlementCreatesAConnectedTradeNetwork" fullname="SkyIslands.Tests.RulesTests.BridgeThenSettlementCreatesAConnectedTradeNetwork" methodname="BridgeThenSettlementCreatesAConnectedTradeNetwork" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1550197533" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.002104" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="BridgeUsesExactlyTheChosenEndpoints" fullname="SkyIslands.Tests.RulesTests.BridgeUsesExactlyTheChosenEndpoints" methodname="BridgeUsesExactlyTheChosenEndpoints" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="887991208" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000177" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1020" name="ComputerCanFinishACompleteGame" fullname="SkyIslands.Tests.RulesTests.ComputerCanFinishACompleteGame" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.022502" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1017" name="ComputerCanFinishACompleteGame(1)" fullname="SkyIslands.Tests.RulesTests.ComputerCanFinishACompleteGame(1)" methodname="ComputerCanFinishACompleteGame" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1227472274" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.010233" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="ComputerCanFinishACompleteGame(42)" fullname="SkyIslands.Tests.RulesTests.ComputerCanFinishACompleteGame(42)" methodname="ComputerCanFinishACompleteGame" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2071848312" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.007135" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="ComputerCanFinishACompleteGame(91)" fullname="SkyIslands.Tests.RulesTests.ComputerCanFinishACompleteGame(91)" methodname="ComputerCanFinishACompleteGame" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="805352268" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.003873" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1015" name="ContractsHaveEnforcedNetworkRequirements" fullname="SkyIslands.Tests.RulesTests.ContractsHaveEnforcedNetworkRequirements" methodname="ContractsHaveEnforcedNetworkRequirements" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="426239914" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000127" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="ExpiredContractsAreReplaced" fullname="SkyIslands.Tests.RulesTests.ExpiredContractsAreReplaced" methodname="ExpiredContractsAreReplaced" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="2071442054" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000409" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1012" name="GeneratedMapIsConnectedAndBalanced" fullname="SkyIslands.Tests.RulesTests.GeneratedMapIsConnectedAndBalanced" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000699" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1009" name="GeneratedMapIsConnectedAndBalanced(1)" fullname="SkyIslands.Tests.RulesTests.GeneratedMapIsConnectedAndBalanced(1)" methodname="GeneratedMapIsConnectedAndBalanced" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1684636304" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000134" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="GeneratedMapIsConnectedAndBalanced(42)" fullname="SkyIslands.Tests.RulesTests.GeneratedMapIsConnectedAndBalanced(42)" methodname="GeneratedMapIsConnectedAndBalanced" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="393696516" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000062" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="GeneratedMapIsConnectedAndBalanced(91)" fullname="SkyIslands.Tests.RulesTests.GeneratedMapIsConnectedAndBalanced(91)" methodname="GeneratedMapIsConnectedAndBalanced" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1246359743" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000061" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1005" name="InvalidBridgeCannotSpendOrChooseAnotherTarget" fullname="SkyIslands.Tests.RulesTests.InvalidBridgeCannotSpendOrChooseAnotherTarget" methodname="InvalidBridgeCannotSpendOrChooseAnotherTarget" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="606186744" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000636" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="OpponentCannotColonizeReservedIsland" fullname="SkyIslands.Tests.RulesTests.OpponentCannotColonizeReservedIsland" methodname="OpponentCannotColonizeReservedIsland" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="178448761" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000068" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="PendingRouteDoesNotCountAsOwnedNetworkOrScore" fullname="SkyIslands.Tests.RulesTests.PendingRouteDoesNotCountAsOwnedNetworkOrScore" methodname="PendingRouteDoesNotCountAsOwnedNetworkOrScore" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1096424048" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000075" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1014" name="PortCanBuildAChosenLongBridge" fullname="SkyIslands.Tests.RulesTests.PortCanBuildAChosenLongBridge" methodname="PortCanBuildAChosenLongBridge" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1774734675" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000101" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="SettlementWithoutBridgeIsRejectedAtomically" fullname="SkyIslands.Tests.RulesTests.SettlementWithoutBridgeIsRejectedAtomically" methodname="SettlementWithoutBridgeIsRejectedAtomically" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="1813136110" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000081" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="SpecializationIsPermanent" fullname="SkyIslands.Tests.RulesTests.SpecializationIsPermanent" methodname="SpecializationIsPermanent" classname="SkyIslands.Tests.RulesTests" runstate="Runnable" seed="357136994" result="Passed" start-time="2026-11-05 23:07:46Z" end-time="2026-11-05 23:07:46Z" duration="0.000129" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/torus/Documents/ChatGPT/New project/SkyIslands/Verification/EditMode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

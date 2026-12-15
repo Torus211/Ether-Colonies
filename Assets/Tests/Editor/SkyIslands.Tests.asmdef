@@ -1,0 +1,1 @@
+{"name":"SkyIslands.Tests","references":["SkyIslands.Rules"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"]}
